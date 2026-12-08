@@ -247,5 +247,21 @@
  "309 N. 3rd St., St. Joseph, IL 61873": [
   40.1117007,
   -88.0417048
+ ],
+ "804 W. Florida Ave. - A, Urbana, IL 61801": null,
+ "1105 W. Main St., Urbana, IL 61801": [
+  40.1142176,
+  -88.2229288
+ ],
+ "1005 E Colorado, Urbana, IL 61801": [
+  40.0946822,
+  -88.2017455
+ ],
+ "Rally Apts, 303 E. Clark St., Champaign, IL 61820": null,
+ "Rally Apts, 305 E. Clark, Champaign, IL 61820": null,
+ "Stoughton - Goodwin Apts, 1110 W. Stoughton St., Urbana, IL 61801": null,
+ "1010 S First St, Champaign, IL 61820": [
+  40.1059582,
+  -88.2382658
  ]
 }
